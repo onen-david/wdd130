@@ -1,0 +1,99 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Merriweather, Georgia, serif;
+        font-size: 16px;
+        background-color: #0B2D4D;
+        color: #333333;
+        min-height: 100vh;
+        padding: 24px;
+    }
+
+    main,
+    footer {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        font-size: 26px;
+        color: #F5B52E;
+        text-align: center;
+        margin: 16px 0;
+        letter-spacing: 1px;
+    }
+
+    form {
+        background-color: #ffffff;
+        border: 2px solid #F5B52E;
+        border-radius: 10px;
+        padding: 24px;
+        display: grid;
+        gap: 16px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    }
+
+    label {
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+        color: #0B2D4D;
+        font-weight: bold;
+        display: block;
+        margin-bottom: 6px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+        padding: 8px 10px;
+        border: 1px solid #aaaaaa;
+        border-radius: 4px;
+        background-color: #f9fbfd;
+        width: 100%;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: 2px solid #F5B52E;
+        border-color: #0B2D4D;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    button {
+        width: 30%;
+        margin: 0 auto;
+        background-color: #0B2D4D;
+        color: #ffffff;
+        border: none;
+        border-radius: 6px;
+        padding: 12px;
+        font-size: 16px;
+        font-family: Arial, sans-serif;
+        cursor: pointer;
+    }
+
+    button:hover,
+    button:focus-visible {
+        background-color: #F5B52E;
+        color: #0B2D4D;
+    }
+
+    footer {
+        color: #F5B52E;
+        padding: 20px;
+    }
+
+    footer p {
+        text-align: center;
+        font-weight: 700;
+    }
