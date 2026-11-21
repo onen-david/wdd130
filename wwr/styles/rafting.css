@@ -82,7 +82,7 @@ nav a:hover {
     height: auto;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 30px;
     width: 100%;
@@ -222,7 +222,7 @@ footer p {
     margin-top: 16px;
 }
 
-.info h3 {
+.info h1 {
     font-family: var(--heading-font);
     font-size: 18px;
     margin-bottom: 8px;
@@ -258,6 +258,7 @@ footer p {
     height: 100%;
     min-height: 400px;
     display: block;
+    border: 0;
 }
 
 .details form {
