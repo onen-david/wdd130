@@ -340,7 +340,7 @@ footer p {
     border-radius: 6px;
 }
 
-.employee h4 {
+.employee h2 {
     font-family: var(--heading-font);
     font-size: 18px;
     color: var(--primary-color);
